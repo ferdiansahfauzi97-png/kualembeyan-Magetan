@@ -1,0 +1,1669 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KUA Kecamatan Lembeyan — Kabupaten Magetan | Kementerian Agama RI</title>
+  <meta name="description" content="Website Resmi Kantor Urusan Agama (KUA) Kecamatan Lembeyan, Kabupaten Magetan, Provinsi Jawa Timur - Kementerian Agama Republik Indonesia." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & Amiri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+            arabic: ['Amiri', 'serif'],
+          },
+          colors: {
+            emerald: {
+              850: '#054e3a',
+              950: '#022c22',
+            },
+            gold: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Animasi Ticker Pengumuman */
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: inline-flex;
+      white-space: nowrap;
+      animation: marquee 32s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+
+    /* Pola Islami Geometris Halus pada Hero */
+    .islamic-pattern {
+      background-color: #064e3b;
+      background-image: radial-gradient(rgba(245, 158, 11, 0.14) 1px, transparent 1px),
+                        radial-gradient(rgba(255, 255, 255, 0.06) 1px, #064e3b 1px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #047857;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #065f46;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-emerald-700 selection:text-white">
+
+  <!-- ==================== 1. TICKER PENGUMUMAN BERJALAN ==================== -->
+  <div class="bg-emerald-950 text-amber-300 border-b border-emerald-800/80 text-xs sm:text-sm py-2 overflow-hidden relative z-50">
+    <div class="max-w-7xl mx-auto px-3 flex items-center gap-3">
+      <span class="shrink-0 bg-amber-500 text-emerald-950 font-bold px-2.5 py-0.5 rounded-full text-[11px] uppercase tracking-wider flex items-center gap-1.5 shadow-sm">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-950 animate-ping"></span>
+        Info Terkini
+      </span>
+      <div class="overflow-hidden w-full relative">
+        <div id="ticker-track" class="animate-marquee font-medium text-emerald-50">
+          <span id="ticker-text-1" class="mx-6">
+            Selamat datang di website resmi KUA Kecamatan Lembeyan | Layanan pendaftaran nikah online melalui SIMKAH Web | Jam operasional: Senin–Jumat, 07:30–16:00 WIB | Info & layanan hubungi WhatsApp 0851-9662-7113
+          </span>
+          <span id="ticker-text-2" class="mx-6" aria-hidden="true">
+            Selamat datang di website resmi KUA Kecamatan Lembeyan | Layanan pendaftaran nikah online melalui SIMKAH Web | Jam operasional: Senin–Jumat, 07:30–16:00 WIB | Info & layanan hubungi WhatsApp 0851-9662-7113
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HEADER & NAVIGASI UTAMA ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <!-- Brand / Logo Kemenag & KUA Lembeyan -->
+        <a href="#beranda" class="flex items-center gap-3 group">
+          <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-emerald-800 to-emerald-600 flex items-center justify-center shadow-md shadow-emerald-900/20 border border-amber-400/50 group-hover:scale-105 transition-transform">
+            <!-- SVG Logo Kemenag / Kubah & Bintang -->
+            <svg class="w-7 h-7 text-amber-300" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M32 6L38 14H26L32 6Z" fill="currentColor"/>
+              <path d="M16 26C16 17.5 23.5 12 32 12C40.5 12 48 17.5 48 26V30H16V26Z" fill="currentColor" fill-opacity="0.9"/>
+              <rect x="12" y="32" width="40" height="5" rx="2.5" fill="#FDE68A"/>
+              <path d="M18 40H46V52C46 54.2091 44.2091 56 42 56H22C19.7909 56 18 54.2091 18 52V40Z" fill="currentColor" fill-opacity="0.85"/>
+              <path d="M28 56V46C28 43.7909 29.7909 42 32 42C34.2091 42 36 43.7909 36 46V56H28Z" fill="#064E3B"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="text-base sm:text-lg font-extrabold text-emerald-900 tracking-tight leading-tight">
+                KUA Kec. Lembeyan
+              </span>
+              <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-md text-[10px] font-bold bg-amber-100 text-amber-800 border border-amber-300">
+                KEMENAG RI
+              </span>
+            </div>
+            <p class="text-xs text-slate-500 font-medium">Kabupaten Magetan — Jawa Timur</p>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden xl:flex items-center gap-1 text-sm font-semibold text-slate-700">
+          <a href="#beranda" class="px-3 py-2 rounded-xl hover:bg-emerald-50 hover:text-emerald-800 transition">Beranda</a>
+          <a href="#petugas" class="px-3 py-2 rounded-xl hover:bg-emerald-50 hover:text-emerald-800 transition">Petugas</a>
+          <a href="#statistik" class="px-3 py-2 rounded-xl hover:bg-emerald-50 hover:text-emerald-800 transition">Statistik</a>
+          <a href="#layanan-mandiri" onclick="switchMandiriTab('konsultasi')" class="px-3 py-2 rounded-xl hover:bg-emerald-50 hover:text-emerald-800 transition">Konsultasi</a>
+          <a href="#layanan-mandiri" onclick="switchMandiriTab('zakat-waris')" class="px-3 py-2 rounded-xl hover:bg-emerald-50 hover:text-emerald-800 transition">Zakat & Wakaf</a>
+          <a href="#arsip-materi" class="px-3 py-2 rounded-xl hover:bg-emerald-50 hover:text-emerald-800 transition">Arsip Digital</a>
+          <a href="#arsip-materi" onclick="filterMateri('Modul PDF')" class="px-3 py-2 rounded-xl hover:bg-emerald-50 hover:text-emerald-800 transition">Materi</a>
+          <a href="#kontak" class="px-3 py-2 rounded-xl hover:bg-emerald-50 hover:text-emerald-800 transition">Kontak</a>
+          <button onclick="openAdminModal()" class="ml-2 px-3.5 py-2 rounded-xl bg-emerald-800 text-white hover:bg-emerald-900 transition flex items-center gap-1.5 shadow-sm">
+            <i class="fa-solid fa-user-shield text-amber-300 text-xs"></i>
+            <span>Admin</span>
+          </button>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <div class="flex items-center gap-2 xl:hidden">
+          <button onclick="openAdminModal()" class="px-3 py-2 rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold flex items-center gap-1.5">
+            <i class="fa-solid fa-user-shield text-amber-600"></i>
+            <span>Admin</span>
+          </button>
+          <button id="mobile-menu-btn" aria-label="Buka Menu" class="p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 border border-slate-200">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 shadow-lg">
+      <div class="grid grid-cols-2 gap-2 text-sm font-semibold">
+        <a href="#beranda" class="mobile-nav-link px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700">Beranda</a>
+        <a href="#petugas" class="mobile-nav-link px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700">Petugas KUA</a>
+        <a href="#statistik" class="mobile-nav-link px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700">Statistik</a>
+        <a href="#layanan-mandiri" onclick="switchMandiriTab('konsultasi')" class="mobile-nav-link px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700">Konsultasi</a>
+        <a href="#layanan-mandiri" onclick="switchMandiriTab('zakat-waris')" class="mobile-nav-link px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700">Zakat & Wakaf</a>
+        <a href="#arsip-materi" class="mobile-nav-link px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700">Arsip Digital</a>
+        <a href="#arsip-materi" onclick="filterMateri('Modul PDF')" class="mobile-nav-link px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700">Materi Bimwin</a>
+        <a href="#kontak" class="mobile-nav-link px-3 py-2.5 rounded-xl bg-slate-50 hover:bg-emerald-50 text-slate-700">Kontak Kantor</a>
+      </div>
+    </div>
+
+    <!-- Bar Pintasan Ikon Cepat (Quick Bar) -->
+    <div class="bg-emerald-50/90 border-t border-emerald-100 py-2 overflow-x-auto">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-2 min-w-max sm:min-w-0">
+        <div class="flex items-center gap-2 sm:gap-3 text-xs font-semibold">
+          <a href="https://simkah4.kemenag.go.id/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-emerald-800 border border-emerald-200 hover:border-amber-400 hover:shadow-sm transition">
+            <i class="fa-solid fa-ring text-amber-600"></i>
+            <span>Daftar Nikah (SIMKAH)</span>
+          </a>
+          <a href="#layanan-mandiri" onclick="switchMandiriTab('zakat-waris')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-emerald-800 border border-emerald-200 hover:border-amber-400 hover:shadow-sm transition">
+            <i class="fa-solid fa-calculator text-emerald-600"></i>
+            <span>Kalkulator Zakat & Waris</span>
+          </a>
+          <a href="#arsip-materi" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-emerald-800 border border-emerald-200 hover:border-amber-400 hover:shadow-sm transition">
+            <i class="fa-solid fa-folder-open text-amber-600"></i>
+            <span>Formulir N1–N6</span>
+          </a>
+          <button onclick="openLayananModal('Legalisasi Buku Nikah')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-emerald-800 border border-emerald-200 hover:border-amber-400 hover:shadow-sm transition">
+            <i class="fa-solid fa-stamp text-emerald-600"></i>
+            <span>Legalisasi Dokumen</span>
+          </button>
+        </div>
+        <a href="https://wa.me/6285196627113?text=Assalamu'alaikum%20KUA%20Kecamatan%20Lembeyan,%20saya%20ingin%20bertanya%20mengenai%20layanan." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800 transition shadow-sm">
+          <i class="fa-brands fa-whatsapp text-sm text-amber-300"></i>
+          <span>0851-9662-7113</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="beranda" class="islamic-pattern text-white relative overflow-hidden pt-10 pb-16 sm:pt-14 sm:pb-20">
+    <!-- Decorative Glow -->
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-amber-500/15 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-emerald-400/15 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <!-- Kolom Kiri Hero -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-900/90 border border-amber-400/50 text-amber-300 text-xs font-bold tracking-wide shadow-sm">
+            <i class="fa-solid fa-certificate text-amber-400"></i>
+            <span>Resmi — Kementerian Agama RI</span>
+          </div>
+
+          <div class="space-y-1">
+            <p class="font-arabic text-2xl sm:text-3xl text-amber-300 tracking-wide" dir="rtl" lang="ar">
+              بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ
+            </p>
+            <p class="text-sm sm:text-base font-semibold text-emerald-200 uppercase tracking-widest">
+              Selamat Datang di Portal Layanan Digital
+            </p>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+              KUA Kecamatan <span class="text-amber-400">Lembeyan</span>
+            </h1>
+          </div>
+
+          <p class="text-emerald-100/95 text-sm sm:text-base leading-relaxed max-w-2xl">
+            Melayani masyarakat Kecamatan Lembeyan, Kabupaten Magetan dengan sepenuh hati dalam pencatatan pernikahan, bimbingan keluarga sakinah, konsultasi keagamaan, serta pengelolaan zakat dan wakaf yang transparan dan akuntabel.
+          </p>
+
+          <!-- Tombol CTA -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#layanan-mandiri" onclick="switchMandiriTab('konsultasi')" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-emerald-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-950/30 transition flex items-center gap-2">
+              <i class="fa-solid fa-comments"></i>
+              <span>Konsultasi Sekarang</span>
+            </a>
+            <a href="#layanan-utama" class="px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white border border-white/25 font-bold text-sm sm:text-base backdrop-blur-sm transition flex items-center gap-2">
+              <i class="fa-solid fa-grid-2"></i>
+              <span>Lihat Layanan</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan Hero: Kartu Ringkasan Statistik Langsung -->
+        <div class="lg:col-span-5">
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-5 sm:p-6 shadow-2xl">
+            <div class="flex items-center justify-between mb-4 pb-3 border-b border-white/15">
+              <div>
+                <h2 class="text-sm font-bold text-amber-300 uppercase tracking-wider">Ringkasan Layanan 2026</h2>
+                <p class="text-xs text-emerald-100">Update real-time pelayanan KUA Lembeyan</p>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/20 border border-emerald-300/40 text-emerald-200 text-xs font-bold">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                Layanan Aktif
+              </span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3.5">
+              <div class="bg-emerald-950/60 border border-emerald-700/60 rounded-2xl p-4">
+                <div class="flex items-center justify-between text-amber-400 mb-1">
+                  <i class="fa-solid fa-heart text-lg"></i>
+                  <span class="text-[11px] font-semibold bg-amber-500/20 px-2 py-0.5 rounded-full">Tahun 2026</span>
+                </div>
+                <div id="hero-total-nikah" class="text-2xl sm:text-3xl font-extrabold text-white">248</div>
+                <p class="text-xs text-emerald-200 mt-0.5">Peristiwa Nikah Tercatat</p>
+              </div>
+
+              <div class="bg-emerald-950/60 border border-emerald-700/60 rounded-2xl p-4">
+                <div class="flex items-center justify-between text-amber-400 mb-1">
+                  <i class="fa-solid fa-star text-lg"></i>
+                  <span class="text-[11px] font-semibold bg-emerald-500/20 px-2 py-0.5 rounded-full">Sangat Baik</span>
+                </div>
+                <div class="text-2xl sm:text-3xl font-extrabold text-white">98,4%</div>
+                <p class="text-xs text-emerald-200 mt-0.5">Indeks Kepuasan Masyarakat</p>
+              </div>
+
+              <div class="bg-emerald-950/60 border border-emerald-700/60 rounded-2xl p-4">
+                <div class="flex items-center justify-between text-amber-400 mb-1">
+                  <i class="fa-solid fa-people-roof text-lg"></i>
+                  <span class="text-[11px] font-semibold bg-amber-500/20 px-2 py-0.5 rounded-full">Catin</span>
+                </div>
+                <div id="hero-peserta-bimwin" class="text-2xl sm:text-3xl font-extrabold text-white">496</div>
+                <p class="text-xs text-emerald-200 mt-0.5">Peserta Bimwin Sakinah</p>
+              </div>
+
+              <div class="bg-emerald-950/60 border border-emerald-700/60 rounded-2xl p-4">
+                <div class="flex items-center justify-between text-amber-400 mb-1">
+                  <i class="fa-solid fa-clock text-lg"></i>
+                  <span class="text-[11px] font-semibold bg-emerald-500/20 px-2 py-0.5 rounded-full">WIB</span>
+                </div>
+                <div class="text-lg sm:text-xl font-extrabold text-white mt-1">07:30–16:00</div>
+                <p class="text-xs text-emerald-200 mt-1">Senin – Jumat</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Kartu Layanan Utama -->
+      <div id="layanan-utama" class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        <!-- Kartu 1 -->
+        <div onclick="openLayananModal('Persyaratan Pernikahan')" class="cursor-pointer group bg-white text-slate-800 rounded-2xl p-5 shadow-lg border-b-4 border-amber-500 hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-xl mb-4 group-hover:bg-emerald-800 group-hover:text-amber-300 transition">
+            <i class="fa-solid fa-ring"></i>
+          </div>
+          <h3 class="font-bold text-lg text-emerald-950 mb-1.5">Pencatatan Nikah</h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-3">
+            Pendaftaran kehendak nikah di kantor KUA (Rp 0) maupun di luar kantor/bedol melalui SIMKAH Web.
+          </p>
+          <span class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 group-hover:text-amber-600">
+            Cek Persyaratan <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </span>
+        </div>
+
+        <!-- Kartu 2 -->
+        <div onclick="openLayananModal('Bimbingan Pra Nikah')" class="cursor-pointer group bg-white text-slate-800 rounded-2xl p-5 shadow-lg border-b-4 border-emerald-600 hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl mb-4 group-hover:bg-amber-500 group-hover:text-emerald-950 transition">
+            <i class="fa-solid fa-hands-holding-child"></i>
+          </div>
+          <h3 class="font-bold text-lg text-emerald-950 mb-1.5">Bimbingan Pra Nikah</h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-3">
+            Pembekalan calon pengantin (Bimwin) menuju keluarga sakinah, mawaddah, warahmah & pencegahan stunting.
+          </p>
+          <span class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 group-hover:text-amber-600">
+            Lihat Jadwal & Syarat <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </span>
+        </div>
+
+        <!-- Kartu 3 -->
+        <div onclick="openLayananModal('Legalisasi Buku Nikah')" class="cursor-pointer group bg-white text-slate-800 rounded-2xl p-5 shadow-lg border-b-4 border-amber-500 hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-800 flex items-center justify-center text-xl mb-4 group-hover:bg-emerald-800 group-hover:text-amber-300 transition">
+            <i class="fa-solid fa-file-signature"></i>
+          </div>
+          <h3 class="font-bold text-lg text-emerald-950 mb-1.5">Legalisasi Dokumen</h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-3">
+            Pengesahan salinan Kutipan Akta Nikah, penerbitan duplikat buku nikah hilang/rusak, dan rekomendasi nikah.
+          </p>
+          <span class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 group-hover:text-amber-600">
+            Cek Persyaratan <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </span>
+        </div>
+
+        <!-- Kartu 4 -->
+        <div onclick="openLayananModal('Konsultasi Agama & Wakaf')" class="cursor-pointer group bg-white text-slate-800 rounded-2xl p-5 shadow-lg border-b-4 border-emerald-600 hover:-translate-y-1 transition-all">
+          <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl mb-4 group-hover:bg-amber-500 group-hover:text-emerald-950 transition">
+            <i class="fa-solid fa-mosque"></i>
+          </div>
+          <h3 class="font-bold text-lg text-emerald-950 mb-1.5">Konsultasi Agama</h3>
+          <p class="text-xs text-slate-600 leading-relaxed mb-3">
+            Bimbingan konsultasi keluarga sakinah, hukum waris, zakat, ikrar wakaf (AIW), serta kemasjidan.
+          </p>
+          <span class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 group-hover:text-amber-600">
+            Detail Layanan <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. PROFIL PETUGAS KUA LEMBEYAN ==================== -->
+  <section id="petugas" class="py-16 bg-white border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
+          Sumber Daya Manusia
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950">Profil Petugas KUA Kec. Lembeyan</h2>
+        <p class="text-sm text-slate-600 mt-2">
+          Aparatur Sipil Negara (ASN) Kementerian Agama yang siap memberikan pelayanan prima, ramah, dan berintegritas kepada masyarakat.
+        </p>
+      </div>
+
+      <div id="petugas-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Diisi oleh JavaScript agar mudah dikelola -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. STATISTIK PERNIKAHAN & LAYANAN ==================== -->
+  <section id="statistik" class="py-16 bg-slate-50 border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-2">
+            Transparansi Data Layanan
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950">Statistik Pernikahan & Layanan</h2>
+          <p class="text-sm text-slate-600 mt-1">Data rekapitulasi peristiwa nikah, rujuk, dan peserta bimbingan perkawinan di Kecamatan Lembeyan.</p>
+        </div>
+
+        <!-- Filter Tahun -->
+        <div class="flex items-center gap-2 bg-white p-1.5 rounded-2xl border border-slate-200 shadow-sm self-start">
+          <span class="text-xs font-bold text-slate-500 pl-2">Tahun:</span>
+          <button onclick="updateStatYear('2024')" data-year="2024" class="stat-year-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100 transition">2024</button>
+          <button onclick="updateStatYear('2025')" data-year="2025" class="stat-year-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100 transition">2025</button>
+          <button onclick="updateStatYear('2026')" data-year="2026" class="stat-year-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-emerald-800 text-white shadow-sm transition">2026</button>
+        </div>
+      </div>
+
+      <!-- 4 Kartu Angka Statistik -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-slate-500 uppercase">Total Nikah</span>
+            <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center"><i class="fa-solid fa-rings-wedding fa-heart"></i></span>
+          </div>
+          <div id="stat-total-nikah" class="text-2xl sm:text-3xl font-extrabold text-emerald-900">248</div>
+          <p class="text-xs text-emerald-600 font-medium mt-1">Pasangan Tercatat</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-slate-500 uppercase">Rata-rata / Bulan</span>
+            <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center"><i class="fa-solid fa-chart-line"></i></span>
+          </div>
+          <div id="stat-rata-bulan" class="text-2xl sm:text-3xl font-extrabold text-emerald-900">20,7</div>
+          <p class="text-xs text-slate-500 font-medium mt-1">Peristiwa per bulan</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-slate-500 uppercase">Peristiwa Rujuk</span>
+            <span class="w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center"><i class="fa-solid fa-handshake"></i></span>
+          </div>
+          <div id="stat-rujuk" class="text-2xl sm:text-3xl font-extrabold text-emerald-900">4</div>
+          <p class="text-xs text-slate-500 font-medium mt-1">Tercatat resmi di KUA</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-slate-500 uppercase">Peserta Bimwin</span>
+            <span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center"><i class="fa-solid fa-users"></i></span>
+          </div>
+          <div id="stat-bimwin" class="text-2xl sm:text-3xl font-extrabold text-emerald-900">496</div>
+          <p class="text-xs text-emerald-600 font-medium mt-1">Calon Pengantin</p>
+        </div>
+      </div>
+
+      <!-- Grafik Chart.js -->
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <h3 id="chart-title" class="font-bold text-base sm:text-lg text-emerald-950">Grafik Bulanan Pernikahan & Bimbingan Perkawinan (Tahun 2026)</h3>
+          <span class="text-xs text-slate-500">Sumber: SIMKAH KUA Kec. Lembeyan</span>
+        </div>
+        <div class="relative w-full h-72 sm:h-80">
+          <canvas id="nikahChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. FITUR LAYANAN MANDIRI & INTERAKTIF ==================== -->
+  <section id="layanan-mandiri" class="py-16 bg-white border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
+          Layanan Digital Mandiri
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950">Konsultasi, Kalkulator Zakat & Waris, serta Wakaf</h2>
+        <p class="text-sm text-slate-600 mt-2">
+          Gunakan fasilitas konsultasi online langsung terhubung ke WhatsApp KUA Lembeyan atau hitung kewajiban zakat dan simulasi pembagian waris secara mandiri.
+        </p>
+      </div>
+
+      <!-- Tab Navigasi -->
+      <div class="flex flex-wrap justify-center gap-2 mb-8">
+        <button onclick="switchMandiriTab('konsultasi')" id="tab-btn-konsultasi" class="mandiri-tab-btn px-5 py-3 rounded-2xl text-sm font-bold bg-emerald-800 text-white shadow-md flex items-center gap-2 transition">
+          <i class="fa-solid fa-headset text-amber-300"></i>
+          <span>Konsultasi Online</span>
+        </button>
+        <button onclick="switchMandiriTab('zakat-waris')" id="tab-btn-zakat-waris" class="mandiri-tab-btn px-5 py-3 rounded-2xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-emerald-50 flex items-center gap-2 transition">
+          <i class="fa-solid fa-scale-balanced text-emerald-700"></i>
+          <span>Kalkulator Zakat & Waris</span>
+        </button>
+        <button onclick="switchMandiriTab('wakaf')" id="tab-btn-wakaf" class="mandiri-tab-btn px-5 py-3 rounded-2xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-emerald-50 flex items-center gap-2 transition">
+          <i class="fa-solid fa-landmark text-amber-600"></i>
+          <span>Layanan Wakaf (AIW)</span>
+        </button>
+      </div>
+
+      <!-- TAB 1: KONSULTASI ONLINE -->
+      <div id="panel-konsultasi" class="mandiri-panel max-w-4xl mx-auto">
+        <div class="bg-gradient-to-br from-emerald-50 to-white border border-emerald-200 rounded-3xl p-6 sm:p-8 shadow-sm">
+          <div class="grid md:grid-cols-12 gap-8 items-start">
+            <div class="md:col-span-5 space-y-4">
+              <div class="w-12 h-12 rounded-2xl bg-emerald-800 text-amber-300 flex items-center justify-center text-xl">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <h3 class="text-xl font-extrabold text-emerald-950">Konsultasi Langsung Petugas KUA</h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Sampaikan pertanyaan seputar syarat nikah, rekomendasi pindah nikah, bimbingan keluarga sakinah, wakaf tanah, maupun jadwal penghulu. Pesan Anda akan diformat otomatis ke WhatsApp resmi KUA Kecamatan Lembeyan.
+              </p>
+              <div class="bg-white rounded-2xl p-4 border border-emerald-100 space-y-2 text-xs">
+                <div class="font-bold text-emerald-900">Kontak Resmi Layanan:</div>
+                <div class="flex items-center gap-2 text-slate-600">
+                  <i class="fa-brands fa-whatsapp text-emerald-600 text-base"></i>
+                  <span>0851-9662-7113</span>
+                </div>
+                <div class="flex items-center gap-2 text-slate-600">
+                  <i class="fa-solid fa-clock text-amber-600"></i>
+                  <span>Respon Cepat: Senin–Jumat (07:30–16:00 WIB)</span>
+                </div>
+              </div>
+            </div>
+
+            <form id="form-konsultasi" class="md:col-span-7 space-y-4 bg-white p-5 sm:p-6 rounded-2xl border border-slate-200 shadow-sm">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Nama Lengkap *</label>
+                <input type="text" id="konsul-nama" required placeholder="Contoh: Ferdiansah Fauzi" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Desa / Kelurahan (Kec. Lembeyan) *</label>
+                  <select id="konsul-desa" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600 bg-white">
+                    <option value="Lembeyan Kulon">Kel. Lembeyan Kulon</option>
+                    <option value="Lembeyan Wetan">Desa Lembeyan Wetan</option>
+                    <option value="Dukuh">Desa Dukuh</option>
+                    <option value="Kediren">Desa Kediren</option>
+                    <option value="Kedungpanji">Desa Kedungpanji</option>
+                    <option value="Krowe">Desa Krowe</option>
+                    <option value="Nguri">Desa Nguri</option>
+                    <option value="Pupus">Desa Pupus</option>
+                    <option value="Tapen">Desa Tapen</option>
+                    <option value="Tunggur">Desa Tunggur</option>
+                    <option value="Luar Kecamatan Lembeyan">Luar Kec. Lembeyan</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Kategori Konsultasi *</label>
+                  <select id="konsul-kategori" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600 bg-white">
+                    <option value="Pendaftaran & Syarat Pernikahan">Pendaftaran & Syarat Pernikahan</option>
+                    <option value="Rekomendasi / Pindah Nikah">Rekomendasi / Pindah Nikah</option>
+                    <option value="Duplikat / Legalisasi Buku Nikah">Duplikat / Legalisasi Buku Nikah</option>
+                    <option value="Konsultasi Keluarga Sakinah">Konsultasi Keluarga Sakinah</option>
+                    <option value="Zakat & Wakaf (AIW)">Zakat & Wakaf (AIW)</option>
+                    <option value="Hukum Waris Islam">Hukum Waris Islam</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Uraian Pertanyaan / Permohonan *</label>
+                <textarea id="konsul-pesan" rows="3" required placeholder="Tuliskan pertanyaan atau rencana tanggal pernikahan Anda..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-3 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-sm shadow-md flex items-center justify-center gap-2 transition">
+                <i class="fa-brands fa-whatsapp text-lg text-amber-300"></i>
+                <span>Kirim ke WhatsApp KUA Lembeyan</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: KALKULATOR ZAKAT & WARIS -->
+      <div id="panel-zakat-waris" class="mandiri-panel hidden max-w-5xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-6">
+          <!-- Kalkulator Zakat -->
+          <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 shadow-sm">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-emerald-800 text-amber-300 flex items-center justify-center">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+              </div>
+              <div>
+                <h3 class="font-extrabold text-lg text-emerald-950">Kalkulator Zakat (2,5%)</h3>
+                <p class="text-xs text-slate-500">Hitung Zakat Penghasilan atau Zakat Maal (Harta)</p>
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Jenis Zakat</label>
+                <select id="zakat-jenis" onchange="hitungZakat()" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white">
+                  <option value="penghasilan">Zakat Penghasilan / Profesi (Per Bulan)</option>
+                  <option value="maal">Zakat Maal / Tabungan & Emas (Per Tahun)</option>
+                </select>
+              </div>
+
+              <div>
+                <label id="zakat-label-input" class="block text-xs font-bold text-slate-700 mb-1">Penghasilan Bersih Per Bulan (Rp)</label>
+                <input type="number" id="zakat-nominal" oninput="hitungZakat()" placeholder="Contoh: 8500000" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm" />
+              </div>
+
+              <div class="bg-white rounded-2xl p-4 border border-emerald-200 space-y-2">
+                <div class="flex justify-between text-xs text-slate-600">
+                  <span>Standar Nisab (Setara 85 gr Emas):</span>
+                  <span id="zakat-nisab-info" class="font-bold text-slate-800">Rp 7.100.000 / bulan</span>
+                </div>
+                <div class="flex justify-between text-xs text-slate-600">
+                  <span>Status Wajib Zakat:</span>
+                  <span id="zakat-status" class="font-bold text-slate-500">Masukkan nominal</span>
+                </div>
+                <div class="pt-2 border-t border-slate-100 flex items-center justify-between">
+                  <span class="text-xs font-bold text-emerald-900">Zakat yang Harus Ditunaikan:</span>
+                  <span id="zakat-hasil" class="text-xl font-extrabold text-emerald-800">Rp 0</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kalkulator Waris Sederhana -->
+          <div class="bg-slate-50 border border-slate-200 rounded-3xl p-6 shadow-sm">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-amber-500 text-emerald-950 flex items-center justify-center">
+                <i class="fa-solid fa-scale-balanced"></i>
+              </div>
+              <div>
+                <h3 class="font-extrabold text-lg text-emerald-950">Simulasi Kalkulator Waris Islam</h3>
+                <p class="text-xs text-slate-500">Estimasi pembagian harta waris (Faraidh) dasar</p>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Total Harta Waris Bersih (Rp)</label>
+                <input type="number" id="waris-harta" placeholder="Contoh: 120000000" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+              </div>
+
+              <div class="grid grid-cols-2 gap-3 text-xs">
+                <div>
+                  <label class="block font-bold text-slate-700 mb-1">Pasangan Pewaris</label>
+                  <select id="waris-pasangan" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white">
+                    <option value="none">Tidak Ada</option>
+                    <option value="suami">Suami (1 orang)</option>
+                    <option value="istri">Istri (1 orang)</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block font-bold text-slate-700 mb-1">Orang Tua Hidup</label>
+                  <select id="waris-ortu" class="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white">
+                    <option value="none">Tidak Ada</option>
+                    <option value="ayah">Ayah Saja</option>
+                    <option value="ibu">Ibu Saja</option>
+                    <option value="keduanya">Ayah & Ibu</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block font-bold text-slate-700 mb-1">Jumlah Anak Laki-laki</label>
+                  <input type="number" id="waris-anak-lk" min="0" value="1" class="w-full px-3 py-2 rounded-xl border border-slate-300" />
+                </div>
+                <div>
+                  <label class="block font-bold text-slate-700 mb-1">Jumlah Anak Perempuan</label>
+                  <input type="number" id="waris-anak-pr" min="0" value="1" class="w-full px-3 py-2 rounded-xl border border-slate-300" />
+                </div>
+              </div>
+
+              <button onclick="hitungWaris()" class="w-full py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-emerald-950 font-bold text-xs sm:text-sm transition">
+                Hitung Simulasi Pembagian Waris
+              </button>
+
+              <div id="waris-hasil-box" class="bg-white rounded-2xl p-3.5 border border-amber-200 text-xs space-y-1.5">
+                <p class="text-slate-500 italic">Masukkan nominal harta dan ahli waris lalu klik tombol hitung.</p>
+              </div>
+              <p class="text-[11px] text-slate-500 leading-snug">
+                *Catatan: Hasil di atas adalah simulasi edukatif dasar. Untuk penetapan ahli waris resmi & kasus kompleks (cucu, saudara, wasiat), silakan berkonsultasi langsung dengan Penyuluh Agama KUA Lembeyan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: LAYANAN WAKAF (AIW) -->
+      <div id="panel-wakaf" class="mandiri-panel hidden max-w-4xl mx-auto">
+        <div class="bg-emerald-950 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+          <div class="flex flex-col md:flex-row justify-between gap-6">
+            <div class="space-y-3 md:w-2/3">
+              <span class="px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold">PPAIW KUA Kec. Lembeyan</span>
+              <h3 class="text-xl sm:text-2xl font-extrabold">Prosedur Pembuatan Akta Ikrar Wakaf (AIW)</h3>
+              <p class="text-xs sm:text-sm text-emerald-100 leading-relaxed">
+                Kepala KUA Kecamatan Lembeyan bertindak sebagai Pejabat Pembuat Akta Ikrar Wakaf (PPAIW) untuk mengamankan aset tanah wakaf masjid, mushola, madrasah, maupun pemakaman umum.
+              </p>
+              <ul class="space-y-2 text-xs sm:text-sm text-emerald-50 pt-2">
+                <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Fotokopi KTP & KK Wakif (pemberi wakaf), Nazhir (pengelola), dan 2 orang saksi.</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Sertifikat Hak Milik (SHM) asli atau Letter C / SPPT PBB terakhir yang sah.</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Surat Keterangan Tidak Sengketa dari Kepala Desa/Kelurahan setempat.</span></li>
+                <li class="flex items-start gap-2"><i class="fa-solid fa-circle-check text-amber-400 mt-1"></i><span>Pengucapan ikrar wakaf di hadapan PPAIW KUA Lembeyan untuk penerbitan AIW & proses sertifikasi BPN.</span></li>
+              </ul>
+            </div>
+            <div class="md:w-1/3 bg-white/10 border border-white/15 rounded-2xl p-5 flex flex-col justify-between">
+              <div>
+                <h4 class="font-bold text-amber-300 text-sm mb-2">Konsultasi Wakaf Tanah</h4>
+                <p class="text-xs text-emerald-100 leading-relaxed">
+                  Ingin mewakafkan tanah atau mengurus sertifikat wakaf melalui program percepatan Kemenag–BPN? Hubungi petugas wakaf kami.
+                </p>
+              </div>
+              <a href="https://wa.me/6285196627113?text=Assalamu'alaikum%20KUA%20Lembeyan,%20saya%20ingin%20konsultasi%20pengurusan%20Akta%20Ikrar%20Wakaf%20(AIW)." target="_blank" rel="noopener noreferrer" class="mt-4 w-full py-2.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-emerald-950 font-bold text-xs text-center transition">
+                Hubungi Petugas Wakaf
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. ARSIP DIGITAL & MATERI BIMWIN + TESTIMONI ==================== -->
+  <section id="arsip-materi" class="py-16 bg-slate-50 border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
+            Pusat Unduhan & Edukasi
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950">Arsip Digital & Materi Bimbingan Perkawinan</h2>
+          <p class="text-sm text-slate-600 mt-1">Unduh blangko formulir nikah (N1–N6), modul PDF keluarga sakinah, serta video edukasi.</p>
+        </div>
+
+        <!-- Filter Kategori -->
+        <div class="flex flex-wrap gap-2">
+          <button onclick="filterMateri('Semua')" data-cat="Semua" class="materi-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-emerald-800 text-white shadow-sm transition">Semua</button>
+          <button onclick="filterMateri('Modul PDF')" data-cat="Modul PDF" class="materi-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-emerald-50 transition">Modul PDF</button>
+          <button onclick="filterMateri('Video')" data-cat="Video" class="materi-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-emerald-50 transition">Video</button>
+          <button onclick="filterMateri('Arsip Digital')" data-cat="Arsip Digital" class="materi-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-emerald-50 transition">Formulir / Arsip Digital</button>
+        </div>
+      </div>
+
+      <!-- Pencarian Materi -->
+      <div class="mb-6 max-w-md">
+        <div class="relative">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+          <input type="text" id="materi-search" oninput="renderMateri()" placeholder="Cari formulir N1, modul sakinah, panduan SIMKAH..." class="w-full pl-10 pr-4 py-2.5 rounded-2xl bg-white border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600" />
+        </div>
+      </div>
+
+      <!-- Grid Materi & Arsip -->
+      <div id="materi-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Diisi via JavaScript -->
+      </div>
+
+      <!-- TESTIMONI MASYARAKAT ("Apa Kata Mereka?") -->
+      <div class="mt-20">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold uppercase tracking-wider mb-2">
+            Indeks Kepuasan Masyarakat
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-emerald-950">Apa Kata Mereka?</h2>
+          <p class="text-sm text-slate-600 mt-1">Testimoni warga Kecamatan Lembeyan yang telah menggunakan layanan KUA.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm relative">
+            <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 italic leading-relaxed mb-4">
+              "Pelayanan pendaftaran nikah di KUA Lembeyan sangat cepat dan transparan. Petugas membantu mengarahkan input SIMKAH dengan sabar hingga buku nikah terbit tepat waktu."
+            </p>
+            <div class="flex items-center gap-3 pt-3 border-t border-slate-100">
+              <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-800 font-bold flex items-center justify-center text-sm">RF</div>
+              <div>
+                <div class="font-bold text-sm text-emerald-950">Rizky Febrian & Nisa</div>
+                <div class="text-xs text-slate-500">Warga Desa Lembeyan Wetan</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm relative">
+            <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 italic leading-relaxed mb-4">
+              "Materi Bimbingan Perkawinan (Bimwin) sangat bermanfaat bagi kami pasangan muda. Penyampaian dari penghulu dan penyuluh mudah dipahami dan aplikatif."
+            </p>
+            <div class="flex items-center gap-3 pt-3 border-t border-slate-100">
+              <div class="w-10 h-10 rounded-full bg-amber-100 text-amber-800 font-bold flex items-center justify-center text-sm">SA</div>
+              <div>
+                <div class="font-bold text-sm text-emerald-950">Siti Aisyah</div>
+                <div class="text-xs text-slate-500">Warga Desa Krowe</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 border border-slate-200 shadow-sm relative">
+            <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 italic leading-relaxed mb-4">
+              "Pengurusan Akta Ikrar Wakaf untuk mushola di desa kami dilayani dengan sangat tertib dan jelas alurnya. Terima kasih KUA Kecamatan Lembeyan."
+            </p>
+            <div class="flex items-center gap-3 pt-3 border-t border-slate-100">
+              <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-800 font-bold flex items-center justify-center text-sm">HM</div>
+              <div>
+                <div class="font-bold text-sm text-emerald-950">H. Mulyono</div>
+                <div class="text-xs text-slate-500">Takmir Masjid Desa Pupus</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. INFO KANTOR & KONTAK ==================== -->
+  <section id="kontak" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-gradient-to-br from-emerald-900 to-emerald-950 rounded-3xl overflow-hidden shadow-xl text-white grid lg:grid-cols-12">
+        <div class="lg:col-span-6 p-6 sm:p-10 space-y-6">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold uppercase tracking-wider mb-2">
+              Lokasi & Jam Pelayanan
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold">Kantor Urusan Agama Kec. Lembeyan</h2>
+            <p class="text-xs sm:text-sm text-emerald-200 mt-1">Kementerian Agama Kabupaten Magetan — Provinsi Jawa Timur</p>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-white/10 text-amber-300 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <div class="font-bold text-amber-300 text-xs uppercase">Alamat Kantor</div>
+                <p class="text-emerald-50 leading-relaxed">
+                  Setugu I, Lembeyan Kulon, Kecamatan Lembeyan, Kabupaten Magetan, Jawa Timur 63372
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-white/10 text-amber-300 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-brands fa-whatsapp"></i>
+              </div>
+              <div>
+                <div class="font-bold text-amber-300 text-xs uppercase">Telepon / WhatsApp Resmi</div>
+                <p class="text-emerald-50 font-semibold">0851-9662-7113</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-xl bg-white/10 text-amber-300 flex items-center justify-center shrink-0 mt-0.5">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <div class="font-bold text-amber-300 text-xs uppercase">Jam Operasional (WIB)</div>
+                <p class="text-emerald-50">Senin – Jumat: 07:30 – 16:00 WIB</p>
+                <p class="text-xs text-emerald-300">Sabtu, Minggu & Hari Libur Nasional: Tutup (Pelayanan Akad Nikah Sesuai Jadwal)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="https://wa.me/6285196627113?text=Assalamu'alaikum%20KUA%20Kecamatan%20Lembeyan" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-2xl bg-amber-500 hover:bg-amber-400 text-emerald-950 font-extrabold text-xs sm:text-sm flex items-center gap-2 transition">
+              <i class="fa-brands fa-whatsapp text-base"></i>
+              <span>Chat WhatsApp Sekarang</span>
+            </a>
+            <a href="https://maps.app.goo.gl/KNtLPYNpCx3ewnA98" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-2xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-xs sm:text-sm flex items-center gap-2 transition">
+              <i class="fa-solid fa-map-location-dot text-amber-300"></i>
+              <span>Buka di Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Peta Interaktif / Visual Lokasi -->
+        <div class="lg:col-span-6 min-h-[280px] bg-emerald-800 relative">
+          <iframe
+            title="https://maps.app.goo.gl/Ca7MCj4ict5mme2G8"
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.2852193996505!2d111.39865859999999!3d-7.759545500000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7999ebedde112d%3A0xc597ab1ed024f716!2sKantor%20Urusan%20Agama%20(KUA)%20Kecamatan%20Lembeyan!5e0!3m2!1sid!2sid!4v1796716042943!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER LENGKAP ==================== -->
+  <footer class="bg-emerald-950 text-emerald-100 pt-14 pb-8 border-t border-emerald-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-emerald-800/80">
+        <!-- Kolom 1: Profil -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-xl bg-amber-500 text-emerald-950 flex items-center justify-center font-extrabold">
+              <i class="fa-solid fa-mosque"></i>
+            </div>
+            <div>
+              <h3 class="font-extrabold text-white text-base">KUA Kec. Lembeyan</h3>
+              <p class="text-[11px] text-amber-300">Kabupaten Magetan — Kemenag RI</p>
+            </div>
+          </div>
+          <p class="text-xs text-emerald-200/90 leading-relaxed">
+            Setugu I, Lembeyan Kulon, Kecamatan Lembeyan, Kabupaten Magetan, Jawa Timur 63372.
+          </p>
+          <p class="text-xs text-emerald-200">
+            <strong class="text-white">WhatsApp:</strong> 0851-9662-7113<br />
+            <strong class="text-white">Jam Layanan:</strong> 07:30 – 16:00 WIB
+          </p>
+        </div>
+
+        <!-- Kolom 2 & 3: Daftar 9 Layanan KUA (Klik untuk Modal Detail Syarat) -->
+        <div class="lg:col-span-2">
+          <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-3 text-amber-300">Daftar Layanan KUA (Klik untuk Syarat)</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+            <button onclick="openLayananModal('Persyaratan Pernikahan')" class="text-left hover:text-amber-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-chevron-right text-[10px] text-amber-400"></i><span>Persyaratan Pernikahan</span>
+            </button>
+            <button onclick="openLayananModal('Rekomendasi / Pindah Nikah')" class="text-left hover:text-amber-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-chevron-right text-[10px] text-amber-400"></i><span>Rekomendasi / Pindah Nikah</span>
+            </button>
+            <button onclick="openLayananModal('Duplikat Buku Nikah')" class="text-left hover:text-amber-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-chevron-right text-[10px] text-amber-400"></i><span>Duplikat Buku Nikah</span>
+            </button>
+            <button onclick="openLayananModal('Legalisasi Buku Nikah')" class="text-left hover:text-amber-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-chevron-right text-[10px] text-amber-400"></i><span>Legalisasi Buku Nikah</span>
+            </button>
+            <button onclick="openLayananModal('Taukil Wali Bilkitabah')" class="text-left hover:text-amber-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-chevron-right text-[10px] text-amber-400"></i><span>Taukil Wali Bilkitabah</span>
+            </button>
+            <button onclick="openLayananModal('Perubahan Data Buku Nikah')" class="text-left hover:text-amber-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-chevron-right text-[10px] text-amber-400"></i><span>Perubahan Data Buku Nikah</span>
+            </button>
+            <button onclick="openLayananModal('Pencatatan Perjanjian Perkawinan')" class="text-left hover:text-amber-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-chevron-right text-[10px] text-amber-400"></i><span>Pencatatan Perjanjian Perkawinan</span>
+            </button>
+            <button onclick="openLayananModal('Pendaftaran Bukti Nikah di Luar Negeri')" class="text-left hover:text-amber-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-chevron-right text-[10px] text-amber-400"></i><span>Pendaftaran Bukti Nikah di Luar Negeri</span>
+            </button>
+            <button onclick="openLayananModal('Itsbat Nikah')" class="text-left hover:text-amber-300 transition flex items-center gap-2">
+              <i class="fa-solid fa-chevron-right text-[10px] text-amber-400"></i><span>Itsbat Nikah</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Kolom 4: Tautan Eksternal & Akses Admin -->
+        <div>
+          <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-3 text-amber-300">Tautan Resmi & Akses</h4>
+          <ul class="space-y-2 text-xs">
+            <li>
+              <a href="https://kemenag.go.id/" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition flex items-center gap-2">
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-amber-400"></i>
+                <span>Portal Kementerian Agama RI</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://simkah4.kemenag.go.id/" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition flex items-center gap-2">
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-amber-400"></i>
+                <span>SIMKAH Web (Daftar Nikah Online)</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://pusaka.kemenag.go.id/" target="_blank" rel="noopener noreferrer" class="hover:text-amber-300 transition flex items-center gap-2">
+                <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-amber-400"></i>
+                <span>Superapps PUSAKA Kemenag</span>
+              </a>
+            </li>
+            <li>
+              <button onclick="openAdminModal()" class="hover:text-amber-300 transition flex items-center gap-2 text-left">
+                <i class="fa-solid fa-lock text-[10px] text-amber-400"></i>
+                <span>Panel Admin KUA Lembeyan</span>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-emerald-300/80">
+        <p>&copy; 2026 KUA Kecamatan Lembeyan, Kabupaten Magetan — Kementerian Agama RI.</p>
+        <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="px-4 py-2 rounded-xl bg-emerald-900 hover:bg-emerald-800 text-amber-300 font-bold flex items-center gap-2 border border-emerald-700 transition">
+          <span>Kembali ke Atas</span>
+          <i class="fa-solid fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== TOMBOL WHATSAPP MENGAMBANG ==================== -->
+  <a href="https://wa.me/6285196627113?text=Assalamu'alaikum%20KUA%20Kecamatan%20Lembeyan,%20mohon%20informasi%20layanan." target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp KUA Lembeyan" class="fixed bottom-5 right-5 z-40 w-13 h-13 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white shadow-xl shadow-emerald-950/30 flex items-center gap-2 font-bold text-xs transition hover:scale-105">
+    <i class="fa-brands fa-whatsapp text-xl text-amber-300"></i>
+    <span class="hidden sm:inline">Layanan WA</span>
+  </a>
+
+  <!-- ==================== MODAL DETAIL PERSYARATAN LAYANAN ==================== -->
+  <div id="layanan-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full p-6 shadow-2xl border border-slate-200 relative animate-fadeIn">
+      <button onclick="closeLayananModal()" aria-label="Tutup" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold mb-2">
+        <i class="fa-solid fa-file-lines"></i>
+        <span>Standar Pelayanan KUA Lembeyan</span>
+      </div>
+      <h3 id="modal-layanan-title" class="text-xl font-extrabold text-emerald-950 mb-3">Judul Layanan</h3>
+      <div id="modal-layanan-body" class="text-xs sm:text-sm text-slate-600 space-y-2.5 max-h-[60vh] overflow-y-auto pr-1"></div>
+      <div class="mt-6 pt-4 border-t border-slate-100 flex flex-wrap justify-end gap-2">
+        <button onclick="closeLayananModal()" class="px-4 py-2 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs">Tutup</button>
+        <a id="modal-layanan-wa" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-xs flex items-center gap-1.5">
+          <i class="fa-brands fa-whatsapp text-amber-300"></i>
+          <span>Tanya Petugas via WA</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL PANEL ADMIN DEMO ==================== -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border border-slate-200 relative">
+      <button onclick="closeAdminModal()" aria-label="Tutup" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <!-- Form Login Admin -->
+      <div id="admin-login-view">
+        <div class="w-11 h-11 rounded-2xl bg-emerald-800 text-amber-300 flex items-center justify-center text-lg mb-3">
+          <i class="fa-solid fa-user-shield"></i>
+        </div>
+        <h3 class="text-lg font-extrabold text-emerald-950">Login Panel Admin KUA</h3>
+        <p class="text-xs text-slate-500 mt-1 mb-4">
+          Masuk untuk memperbarui pengumuman berjalan dan statistik layanan tahun 2026 secara langsung.
+        </p>
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-3 text-xs text-amber-900 mb-4">
+          <strong>Akun Demo:</strong> User: <code class="font-bold">admin</code> | Password: <code class="font-bold">lembeyan2026</code>
+        </div>
+        <form onsubmit="handleAdminLogin(event)" class="space-y-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Username</label>
+            <input type="text" id="admin-user" value="admin" required class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Password</label>
+            <input type="password" id="admin-pass" value="lembeyan2026" required class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <p id="admin-login-error" class="hidden text-xs text-red-600 font-semibold"></p>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-sm">
+            Masuk Dashboard Admin
+          </button>
+        </form>
+      </div>
+
+      <!-- Dashboard Admin Setelah Login -->
+      <div id="admin-dashboard-view" class="hidden space-y-4">
+        <div class="flex items-center justify-between">
+          <h3 class="text-lg font-extrabold text-emerald-950">Pengaturan Cepat KUA</h3>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">Admin Aktif</span>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">Teks Ticker Pengumuman</label>
+          <textarea id="admin-ticker-input" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs"></textarea>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Total Nikah (2026)</label>
+            <input type="number" id="admin-nikah-input" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">Peserta Bimwin (2026)</label>
+            <input type="number" id="admin-bimwin-input" class="w-full px-3 py-2 rounded-xl border border-slate-300 text-sm" />
+          </div>
+        </div>
+
+        <div id="admin-save-msg" class="hidden text-xs font-bold text-emerald-700 bg-emerald-50 p-2.5 rounded-xl border border-emerald-200">
+          Perubahan berhasil diterapkan pada halaman!
+        </div>
+
+        <div class="flex justify-end gap-2 pt-2">
+          <button onclick="closeAdminModal()" class="px-4 py-2 rounded-xl bg-slate-100 text-slate-700 font-bold text-xs">Tutup</button>
+          <button onclick="saveAdminChanges()" class="px-4 py-2 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-xs">Simpan Perubahan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIKA & DATA ==================== -->
+  <script>
+    // 1. DATA PROFIL PETUGAS KUA KECAMATAN LEMBEYAN
+    const dataPetugas = [
+      {
+        nama: "H. Kudori, S.I.P., M.Pd.I",
+        jabatan: "Kepala KUA & PPAIW",
+        nip: "NIP. 19691129 200604 1 002",
+        tugas: "Pimpinan KUA, Penghulu Ahli Muda, & Pejabat Pembuat Akta Ikrar Wakaf",
+        inisial: "K"
+      },
+      {
+        nama: "Yuli Setiyono, S.H.I, M.H.I",
+        jabatan: "Penghulu Ahli Muda",
+        nip: "NIP. 19760712 200604 1 013",
+        tugas: "Pemeriksaan Berkas Nikah, Rafak, Pencatatan Akad Nikah & Bimbingan Catin",
+        inisial: "YS"
+      },
+      {
+        nama: "Robbin Dayyan Yahuda, S.Ag, M.Pd.I",
+        jabatan: "Penghulu Ahli Pertama",
+        nip: "NIP. 19950416 202505 1 003",
+        tugas: "Pemeriksaan Berkas Nikah, Akta Ikrar Wakaf, Pencatatan Akad Nikah & Operator SIMKAH",
+        inisial: "RDY"
+      },
+      {
+        nama: "Ferdiansah, S.Ag, M.Ag",
+        jabatan: "Penyuluh Agama Islam Ahli Pertama",
+        nip: "NIP. 19970901 202505 1 004",
+        tugas: "Bimbingan Keluarga Sakinah/Perkawinan, Pembinaan Majelis Taklim, Konsultasi dan HUMAS KUA",
+        inisial: "F"
+      },
+      {
+nama: "Sri Wahyuni, S.Ag",
+        jabatan: "Penyuluh Agama Islam Ahli Muda",
+        nip: "NIP. 19970901 202505 1 004",
+        tugas: "Bimbingan Keluarga Sakinah, Pembinaan Majelis Taklim & Konsultasi dan Fasilitator Pemulasaran Jenazah",
+        inisial: "SW"
+      },
+      {
+        nama: "Wiwik Dwi Astuti, S.H",
+        jabatan: "Penyuluh Agama Islam Ahli Pertama",
+        nip: "NIP. 19950527 202321 2 030",
+        tugas: "Bimbingan Keluarga Sakinah, Pembinaan Majelis Taklim & Konsultasi",
+        inisial: "WDA"
+      },
+      {
+        nama: "Singgih Saputro, S.Pd.",
+        jabatan: "Penata Layanan Operasional",
+        nip: "NIP. 19890323 202521 1 073",
+        tugas: "Operator SIMKAH, Layanan Dokumen pernikahan, Absensi Pegawai dan Inventarisasi KUA",
+        inisial: "SS"
+      },
+      {
+        nama: "Annisaurridha.",
+        jabatan: "Pengadministrasi Perkantoran",
+        nip: "NIP. 19930815 202521 2 016",
+        tugas: "Layanan Front Office, Operator Srikandi, & Legalisasi Dokumen",
+        inisial: "A"
+      }
+    ];
+
+    function renderPetugas() {
+      const container = document.getElementById('petugas-grid');
+      container.innerHTML = dataPetugas.map(p => `
+        <div class="bg-slate-50 hover:bg-white rounded-3xl p-6 border border-slate-200 hover:border-amber-400 shadow-sm hover:shadow-md transition-all text-center flex flex-col justify-between">
+          <div>
+            <div class="w-20 h-20 mx-auto rounded-2xl bg-gradient-to-br from-emerald-800 to-emerald-600 text-amber-300 font-extrabold text-2xl flex items-center justify-center shadow-md mb-4 border-2 border-amber-300/60">
+              ${p.inisial}
+            </div>
+            <span class="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-[11px] font-bold mb-2">
+              ${p.jabatan}
+            </span>
+            <h3 class="font-extrabold text-base text-emerald-950 leading-snug">${p.nama}</h3>
+            <p class="text-[11px] text-slate-400 font-medium mt-1">${p.nip}</p>
+          </div>
+          <p class="text-xs text-slate-600 mt-4 pt-3 border-t border-slate-200/80 leading-relaxed">
+            ${p.tugas}
+          </p>
+        </div>
+      `).join('');
+    }
+
+    // 2. DATA STATISTIK & CHART.JS
+    const dataStatistik = {
+      '2024': {
+        totalNikah: 274,
+        rataBulan: '22,8',
+        rujuk: 6,
+        bimwin: 548,
+        bulananNikah: [22, 18, 12, 31, 28, 25, 24, 21, 23, 24, 22, 24],
+        bulananBimwin: [44, 36, 24, 62, 56, 50, 48, 42, 46, 48, 44, 48]
+      },
+      '2025': {
+        totalNikah: 261,
+        rataBulan: '21,8',
+        rujuk: 5,
+        bimwin: 522,
+        bulananNikah: [20, 17, 10, 30, 27, 24, 23, 20, 22, 23, 22, 23],
+        bulananBimwin: [40, 34, 20, 60, 54, 48, 46, 40, 44, 46, 44, 46]
+      },
+      '2026': {
+        totalNikah: 248,
+        rataBulan: '20,7',
+        rujuk: 4,
+        bimwin: 496,
+        bulananNikah: [19, 16, 11, 29, 25, 22, 21, 19, 21, 22, 21, 22],
+        bulananBimwin: [38, 32, 22, 58, 50, 44, 42, 38, 42, 44, 42, 44]
+      }
+    };
+
+    let currentYear = '2026';
+    let nikahChartInstance = null;
+
+    function initChart() {
+      const ctx = document.getElementById('nikahChart').getContext('2d');
+      const d = dataStatistik[currentYear];
+
+      nikahChartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'],
+          datasets: [
+            {
+              label: 'Peristiwa Nikah',
+              data: d.bulananNikah,
+              backgroundColor: '#065f46',
+              borderRadius: 8
+            },
+            {
+              label: 'Peserta Bimwin (Catin)',
+              data: d.bulananBimwin,
+              backgroundColor: '#f59e0b',
+              borderRadius: 8
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'top',
+              labels: { font: { family: "'Plus Jakarta Sans', sans-serif", weight: 'bold' } }
+            }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              grid: { color: '#f1f5f9' }
+            },
+            x: {
+              grid: { display: false }
+            }
+          }
+        }
+      });
+    }
+
+    function updateStatYear(year) {
+      currentYear = year;
+      const d = dataStatistik[year];
+
+      document.getElementById('stat-total-nikah').textContent = d.totalNikah;
+      document.getElementById('stat-rata-bulan').textContent = d.rataBulan;
+      document.getElementById('stat-rujuk').textContent = d.rujuk;
+      document.getElementById('stat-bimwin').textContent = d.bimwin;
+      document.getElementById('chart-title').textContent = `Grafik Bulanan Pernikahan & Bimbingan Perkawinan (Tahun ${year})`;
+
+      // Update tombol aktif
+      document.querySelectorAll('.stat-year-btn').forEach(btn => {
+        if (btn.dataset.year === year) {
+          btn.className = 'stat-year-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-emerald-800 text-white shadow-sm transition';
+        } else {
+          btn.className = 'stat-year-btn px-3.5 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:bg-slate-100 transition';
+        }
+      });
+
+      if (nikahChartInstance) {
+        nikahChartInstance.data.datasets[0].data = d.bulananNikah;
+        nikahChartInstance.data.datasets[1].data = d.bulananBimwin;
+        nikahChartInstance.update();
+      }
+    }
+
+    // 3. TAB LAYANAN MANDIRI (KONSULTASI, ZAKAT & WARIS, WAKAF)
+    function switchMandiriTab(tabName) {
+      document.querySelectorAll('.mandiri-panel').forEach(panel => panel.classList.add('hidden'));
+      document.getElementById(`panel-${tabName}`).classList.remove('hidden');
+
+      document.querySelectorAll('.mandiri-tab-btn').forEach(btn => {
+        btn.className = 'mandiri-tab-btn px-5 py-3 rounded-2xl text-sm font-bold bg-slate-100 text-slate-700 hover:bg-emerald-50 flex items-center gap-2 transition';
+      });
+      const activeBtn = document.getElementById(`tab-btn-${tabName}`);
+      if (activeBtn) {
+        activeBtn.className = 'mandiri-tab-btn px-5 py-3 rounded-2xl text-sm font-bold bg-emerald-800 text-white shadow-md flex items-center gap-2 transition';
+      }
+    }
+
+    // Form Konsultasi -> WhatsApp
+    document.getElementById('form-konsultasi').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const nama = document.getElementById('konsul-nama').value.trim();
+      const desa = document.getElementById('konsul-desa').value;
+      const kategori = document.getElementById('konsul-kategori').value;
+      const pesan = document.getElementById('konsul-pesan').value.trim();
+
+      const textWA = `Assalamu'alaikum Wr. Wb. Admin KUA Kecamatan Lembeyan.%0A%0ASaya ingin berkonsultasi:%0A• *Nama:* ${encodeURIComponent(nama)}%0A• *Asal:* ${encodeURIComponent(desa)}%0A• *Kategori:* ${encodeURIComponent(kategori)}%0A• *Pertanyaan:* ${encodeURIComponent(pesan)}%0A%0ATerima kasih.`;
+      window.open(`https://wa.me/6285196627113?text=${textWA}`, '_blank', 'noopener,noreferrer');
+    });
+
+    // Kalkulator Zakat
+    function formatRupiah(num) {
+      return 'Rp ' + Math.round(num).toLocaleString('id-ID');
+    }
+
+    function hitungZakat() {
+      const jenis = document.getElementById('zakat-jenis').value;
+      const nominal = parseFloat(document.getElementById('zakat-nominal').value) || 0;
+      const labelInput = document.getElementById('zakat-label-input');
+      const nisabInfo = document.getElementById('zakat-nisab-info');
+      const statusEl = document.getElementById('zakat-status');
+      const hasilEl = document.getElementById('zakat-hasil');
+
+      // Asumsi nisab 85 gr emas (~Rp 85.200.000/tahun atau ~Rp 7.100.000/bulan)
+      const nisab = jenis === 'penghasilan' ? 7100000 : 85200000;
+      labelInput.textContent = jenis === 'penghasilan'
+        ? 'Penghasilan Bersih Per Bulan (Rp)'
+        : 'Total Harta Tersimpan Selama 1 Haul / Tahun (Rp)';
+      nisabInfo.textContent = jenis === 'penghasilan' ? 'Rp 7.100.000 / bulan' : 'Rp 85.200.000 / tahun';
+
+      if (nominal <= 0) {
+        statusEl.textContent = 'Masukkan nominal';
+        statusEl.className = 'font-bold text-slate-500';
+        hasilEl.textContent = 'Rp 0';
+        return;
+      }
+
+      if (nominal >= nisab) {
+        statusEl.textContent = 'Wajib Zakat (Mencapai Nisab)';
+        statusEl.className = 'font-bold text-emerald-700';
+        hasilEl.textContent = formatRupiah(nominal * 0.025);
+      } else {
+        statusEl.textContent = 'Belum Mencapai Nisab (Disunnahkan Infaq)';
+        statusEl.className = 'font-bold text-amber-600';
+        hasilEl.textContent = 'Rp 0';
+      }
+    }
+
+    // Kalkulator Waris Sederhana
+    function hitungWaris() {
+      const harta = parseFloat(document.getElementById('waris-harta').value) || 0;
+      const pasangan = document.getElementById('waris-pasangan').value;
+      const ortu = document.getElementById('waris-ortu').value;
+      const anakLk = parseInt(document.getElementById('waris-anak-lk').value) || 0;
+      const anakPr = parseInt(document.getElementById('waris-anak-pr').value) || 0;
+      const box = document.getElementById('waris-hasil-box');
+
+      if (harta <= 0) {
+        box.innerHTML = '<p class="text-red-600 font-semibold">Mohon masukkan nominal total harta waris terlebih dahulu.</p>';
+        return;
+      }
+
+      const punyaAnak = (anakLk + anakPr) > 0;
+      let bagianSuami = 0;
+      let bagianIstri = 0;
+      let bagianAyah = 0;
+      let bagianIbu = 0;
+
+      // 1. Bagian Pasangan
+      if (pasangan === 'suami') {
+        bagianSuami = punyaAnak ? (1 / 4) : (1 / 2);
+      } else if (pasangan === 'istri') {
+        bagianIstri = punyaAnak ? (1 / 8) : (1 / 4);
+      }
+
+      // 2. Bagian Orang Tua
+      if (ortu === 'ayah' || ortu === 'keduanya') {
+        bagianAyah = punyaAnak ? (1 / 6) : 0; // Jika tanpa anak, ayah dapat ashabah
+      }
+      if (ortu === 'ibu' || ortu === 'keduanya') {
+        bagianIbu = punyaAnak ? (1 / 6) : (1 / 3);
+      }
+
+      let totalFurudh = bagianSuami + bagianIstri + bagianAyah + bagianIbu;
+      let sisa = Math.max(0, 1 - totalFurudh);
+
+      let rincian = [];
+      if (bagianSuami > 0) rincian.push(`<li>• <strong>Suami (${punyaAnak ? '1/4' : '1/2'}):</strong> ${formatRupiah(harta * bagianSuami)}</li>`);
+      if (bagianIstri > 0) rincian.push(`<li>• <strong>Istri (${punyaAnak ? '1/8' : '1/4'}):</strong> ${formatRupiah(harta * bagianIstri)}</li>`);
+      if (bagianIbu > 0) rincian.push(`<li>• <strong>Ibu (${punyaAnak ? '1/6' : '1/3'}):</strong> ${formatRupiah(harta * bagianIbu)}</li>`);
+      if (bagianAyah > 0) rincian.push(`<li>• <strong>Ayah (1/6):</strong> ${formatRupiah(harta * bagianAyah)}</li>`);
+
+      // Distribusi Sisa (Ashabah)
+      if (punyaAnak && sisa > 0) {
+        const totalBobot = (anakLk * 2) + anakPr;
+        const perSatuBobot = (harta * sisa) / totalBobot;
+        if (anakLk > 0) {
+          rincian.push(`<li>• <strong>${anakLk} Anak Laki-laki (2 bagian/anak):</strong> ${formatRupiah(perSatuBobot * 2)} / anak</li>`);
+        }
+        if (anakPr > 0) {
+          rincian.push(`<li>• <strong>${anakPr} Anak Perempuan (1 bagian/anak):</strong> ${formatRupiah(perSatuBobot)} / anak</li>`);
+        }
+      } else if (!punyaAnak && (ortu === 'ayah' || ortu === 'keduanya') && sisa > 0) {
+        rincian.push(`<li>• <strong>Ayah (Ashabah Sisa):</strong> ${formatRupiah(harta * sisa)}</li>`);
+      } else if (sisa > 0) {
+        rincian.push(`<li>• <strong>Sisa Harta (Ashabah / Radd):</strong> ${formatRupiah(harta * sisa)}</li>`);
+      }
+
+      box.innerHTML = `<ul class="space-y-1 text-slate-700">${rincian.join('')}</ul>`;
+    }
+
+    // 4. DATA ARSIP DIGITAL & MATERI BIMWIN
+    const dataMateri = [
+      {
+        judul: "Formulir Model N1 – N6 Pendaftaran Nikah",
+        kategori: "Arsip Digital",
+        deskripsi: "Paket format pengantar nikah dari Kelurahan/Desa, permohonan kehendak nikah, dan surat persetujuan mempelai.",
+        icon: "fa-file-word",
+        aksiText: "Unduh Panduan Format",
+        url: "https://docs.google.com/document/d/17H_93zF-0WqTXf-f2Ny6_FPzBwelsdLT/edit?usp=sharing&ouid=108184551717521980679&rtpof=true&sd=true"
+      },
+      {
+        judul: "Modul Fondasi Keluarga Sakinah (Bimwin)",
+        kategori: "Modul PDF",
+        deskripsi: "Buku pegangan resmi Kementerian Agama RI bagi calon pengantin untuk membangun ketahanan keluarga.",
+        icon: "fa-file-pdf",
+        aksiText: "Baca Modul PDF",
+        url: "https://drive.google.com/file/d/1WDSjBcIFMVycgHhYtwb4ApRAly8j8czW/view?usp=sharing"
+      },
+      {
+        judul: "Video Panduan Pendaftaran Nikah via SIMKAH",
+        kategori: "Video",
+        deskripsi: "Tutorial langkah demi langkah membuat akun, memilih jadwal akad di KUA Lembeyan, dan cetak bukti daftar.",
+        icon: "fa-circle-play",
+        aksiText: "Tonton Panduan",
+        url: "https://youtu.be/Giw7WeY9G9A?si=s0wqrXGhqP-GZVw1"
+      },
+      {
+        judul: "Blangko Surat Taukil Wali Bilkitabah",
+        kategori: "Arsip Digital",
+        deskripsi: "Format surat mewakilkan wali nikah secara tertulis bagi wali nasab yang berhalangan hadir saat akad.",
+        icon: "fa-file-lines",
+        aksiText: "Lihat Persyaratan",
+        modalTrigger: "Taukil Wali Bilkitabah"
+      },
+      {
+        judul: "Buku Saku Kesehatan Reproduksi & Stunting Catin",
+        kategori: "Modul PDF",
+        deskripsi: "Materi kolaborasi Kemenag & BKKBN/Puskesmas Lembeyan untuk persiapan kesehatan calon pengantin.",
+        icon: "fa-book-medical",
+        aksiText: "Baca Materi",
+        url: "https://drive.google.com/file/d/1YTmlP_hdInQT7Zl2ULGCoy41N1rsjmYa/view?usp=sharing"
+      },
+      {
+        judul: "Video Edukasi Pengelolaan Keuangan Keluarga",
+        kategori: "Video",
+        deskripsi: "Tips praktis mengatur anggaran rumah tangga syariah bagi pasangan baru menikah.",
+        icon: "fa-video",
+        aksiText: "Tonton Video",
+        url: "https://youtu.be/5gzXhqIkCMk?si=wOi9MOP2BgclAvCK"
+      }
+    ];
+
+    let activeMateriCategory = 'Semua';
+
+    function filterMateri(cat) {
+      activeMateriCategory = cat;
+      document.querySelectorAll('.materi-filter-btn').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'materi-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-emerald-800 text-white shadow-sm transition';
+        } else {
+          btn.className = 'materi-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-emerald-50 transition';
+        }
+      });
+      renderMateri();
+    }
+
+    function renderMateri() {
+      const keyword = (document.getElementById('materi-search').value || '').toLowerCase();
+      const filtered = dataMateri.filter(item => {
+        const matchCat = activeMateriCategory === 'Semua' || item.kategori === activeMateriCategory;
+        const matchKey = item.judul.toLowerCase().includes(keyword) || item.deskripsi.toLowerCase().includes(keyword);
+        return matchCat && matchKey;
+      });
+
+      const grid = document.getElementById('materi-grid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="col-span-full text-center py-8 text-sm text-slate-500">Tidak ada dokumen atau materi yang sesuai dengan pencarian.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        const badgeColor = item.kategori === 'Modul PDF'
+          ? 'bg-red-100 text-red-700'
+          : item.kategori === 'Video'
+          ? 'bg-amber-100 text-amber-800'
+          : 'bg-emerald-100 text-emerald-800';
+
+        const actionHtml = item.modalTrigger
+          ? `<button onclick="openLayananModal('${item.modalTrigger}')" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800 hover:text-amber-600 transition">${item.aksiText} <i class="fa-solid fa-arrow-right text-[10px]"></i></button>`
+          : `<a href="${item.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-800 hover:text-amber-600 transition">${item.aksiText} <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a>`;
+
+        return `
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 hover:border-emerald-400 shadow-sm flex flex-col justify-between transition">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="px-2.5 py-1 rounded-lg text-[11px] font-bold ${badgeColor}">${item.kategori}</span>
+                <i class="fa-solid ${item.icon} text-lg text-emerald-700"></i>
+              </div>
+              <h3 class="font-bold text-base text-emerald-950 mb-1.5 leading-snug">${item.judul}</h3>
+              <p class="text-xs text-slate-600 leading-relaxed mb-4">${item.deskripsi}</p>
+            </div>
+            <div class="pt-3 border-t border-slate-100">
+              ${actionHtml}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 5. MODAL DETAIL 9 LAYANAN KUA
+    const detailLayananMap = {
+      "Persyaratan Pernikahan": [
+        "1. Surat Pengantar Nikah dari Desa/Kelurahan (Model N1).",
+        "2. Permohonan Kehendak Nikah (Model N2) & Persetujuan Mempelai (Model N4).",
+        "3. Fotokopi KTP, Kartu Keluarga (KK), dan Akta Kelahiran/Ijazah terakhir calon pengantin.",
+        "4. Fotokopi KTP Wali Nikah & 2 orang saksi nikah.",
+        "5. Pas foto latar belakang biru ukuran 2x3 (4 lembar) dan 4x6 (2 lembar).",
+        "6. Surat Rekomendasi Nikah dari KUA asal (jika calon pengantin berasal dari luar Kecamatan Lembeyan).",
+        "7. Akta Cerai asli (bagi berstatus Duda/Janda Cerai) atau Akta Kematian (bagi Cerai Mati).",
+        "8. Pendaftaran dilakukan minimal 10 hari kerja sebelum pelaksanaan akad nikah melalui SIMKAH Web."
+      ],
+      "Bimbingan Pra Nikah": [
+        "1. Calon pengantin telah mendaftarkan kehendak nikah di KUA Kecamatan Lembeyan.",
+        "2. Mengikuti sesi Bimbingan Perkawinan (Bimwin) Mandiri atau Klasikal sesuai jadwal dari Penyuluh Agama KUA.",
+        "3. Membawa bukti pendaftaran SIMKAH & surat keterangan pemeriksaan kesehatan/catin dari Puskesmas Lembeyan.",
+        "4. Peserta akan mendapatkan Sertifikat Bimbingan Perkawinan setelah mengikuti seluruh materi."
+      ],
+      "Rekomendasi / Pindah Nikah": [
+        "1. Surat Pengantar Nikah (Model N1) dari Kelurahan/Desa di wilayah Kecamatan Lembeyan.",
+        "2. Fotokopi KTP dan Kartu Keluarga (KK) pemohon.",
+        "3. Fotokopi KTP calon pasangan & alamat KUA tujuan pernikahan.",
+        "4. Akta Cerai / Akta Kematian asli (apabila berstatus pernah menikah)."
+      ],
+      "Duplikat Buku Nikah": [
+        "1. Surat Keterangan Kehilangan dari Kepolisian (jika buku nikah hilang) atau menyerahkan buku nikah fisik yang rusak.",
+        "2. Surat Pengantar dari Kepala Desa/Kelurahan setempat.",
+        "3. Fotokopi KTP dan Kartu Keluarga (KK) suami dan istri.",
+        "4. Pas foto ukuran 2x3 latar biru masing-masing 2 lembar.",
+        "5. Nomor Akta Nikah / tahun pernikahan untuk pengecekan register arsip di KUA Lembeyan."
+      ],
+      "Legalisasi Buku Nikah": [
+        "1. Membawa Kutipan Akta Nikah (Buku Nikah) asli milik suami atau istri.",
+        "2. Fotokopi Buku Nikah yang akan dilegalisasi (maksimal 5 lembar).",
+        "3. Fotokopi KTP pemohon.",
+        "4. Apabila diwakilkan, melampirkan surat kuasa bermeterai dan fotokopi KTP penerima kuasa."
+      ],
+      "Taukil Wali Bilkitabah": [
+        "1. Wali nikah berhalangan hadir langsung pada akad nikah karena alasan syar'i/jarak jauh.",
+        "2. Surat pernyataan Taukil Wali yang ditandatangani wali di hadapan Kepala KUA domisili wali dengan 2 orang saksi.",
+        "3. Fotokopi KTP Wali Nikah dan fotokopi KTP 2 orang saksi.",
+        "4. Dokumen asli dikirimkan kepada Kepala KUA tempat pelaksanaan akad nikah."
+      ],
+      "Perubahan Data Buku Nikah": [
+        "1. Kutipan Akta Nikah (Buku Nikah) asli suami dan istri.",
+        "2. Fotokopi KTP dan Kartu Keluarga (KK) terbaru yang sudah diperbarui di Disdukcapil.",
+        "3. Putusan/Penetapan Pengadilan Agama (jika perubahan menyangkut identitas substansial) atau Akta Kelahiran/Ijazah untuk perbaikan salah tulis.",
+        "4. Mengisi formulir permohonan perubahan data di KUA Kecamatan Lembeyan."
+      ],
+      "Pencatatan Perjanjian Perkawinan": [
+        "1. Akta Perjanjian Perkawinan yang dibuat oleh Notaris sebelum atau selama perkawinan berlangsung.",
+        "2. Kutipan Akta Nikah (Buku Nikah) asli suami dan istri.",
+        "3. Fotokopi KTP dan Kartu Keluarga (KK) kedua belah pihak.",
+        "4. Pencatatan dilakukan pada register akta nikah oleh Kepala KUA."
+      ],
+      "Pendaftaran Bukti Nikah di Luar Negeri": [
+        "1. Bukti pencatatan perkawinan dari negara setempat yang telah diterjemahkan resmi ke dalam Bahasa Indonesia.",
+        "2. Surat Keterangan dari Perwakilan Republik Indonesia (KBRI/KJRI) di negara setempat.",
+        "3. Fotokopi Paspor, KTP, dan Kartu Keluarga (KK) WNI.",
+        "4. Dilaporkan ke KUA Kecamatan Lembeyan paling lambat 1 tahun setelah kembali ke Indonesia."
+      ],
+      "Itsbat Nikah": [
+        "1. Salinan Penetapan Itsbat Nikah yang telah berkekuatan hukum tetap dari Pengadilan Agama Magetan.",
+        "2. Fotokopi KTP dan Kartu Keluarga (KK) suami dan istri.",
+        "3. Pas foto ukuran 2x3 latar biru masing-masing 3 lembar.",
+        "4. KUA menerbitkan Kutipan Akta Nikah berdasarkan penetapan Pengadilan Agama tersebut."
+      ],
+      "Konsultasi Agama & Wakaf": [
+        "1. Konsultasi Keluarga Sakinah & Mediasi Rumah Tangga dilayani gratis oleh Penyuluh Agama Islam.",
+        "2. Pembuatan Akta Ikrar Wakaf (AIW) dilayani oleh Kepala KUA selaku PPAIW dengan melampirkan SHM/Letter C asli, KTP Wakif, Nazhir, dan 2 saksi.",
+        "3. Informasi kalibrasi arah kiblat mushola/masjid serta pembinaan kemasjidan wilayah Kec. Lembeyan."
+      ]
+    };
+
+    function openLayananModal(title) {
+      const items = detailLayananMap[title] || ["Silakan hubungi petugas KUA Kecamatan Lembeyan untuk informasi persyaratan selengkapnya."];
+      document.getElementById('modal-layanan-title').textContent = title;
+      document.getElementById('modal-layanan-body').innerHTML = `
+        <ul class="space-y-2 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+          ${items.map(i => `<li class="leading-relaxed">${i}</li>`).join('')}
+        </ul>
+      `;
+      document.getElementById('modal-layanan-wa').href = `https://wa.me/6285196627113?text=Assalamu'alaikum%20KUA%20Lembeyan,%20saya%20ingin%20bertanya%20tentang%20${encodeURIComponent(title)}.`;
+      document.getElementById('layanan-modal').classList.remove('hidden');
+    }
+
+    function closeLayananModal() {
+      document.getElementById('layanan-modal').classList.add('hidden');
+    }
+
+    // 6. PANEL ADMIN DEMO
+    let isAdminLoggedIn = false;
+
+    function openAdminModal() {
+      document.getElementById('admin-modal').classList.remove('hidden');
+      if (isAdminLoggedIn) {
+        showAdminDashboard();
+      }
+    }
+
+    function closeAdminModal() {
+      document.getElementById('admin-modal').classList.add('hidden');
+      document.getElementById('admin-save-msg').classList.add('hidden');
+    }
+
+    function handleAdminLogin(e) {
+      e.preventDefault();
+      const user = document.getElementById('admin-user').value.trim();
+      const pass = document.getElementById('admin-pass').value.trim();
+      const errEl = document.getElementById('admin-login-error');
+
+      if (user === 'admin' && pass === 'lembeyan2026') {
+        isAdminLoggedIn = true;
+        errEl.classList.add('hidden');
+        showAdminDashboard();
+      } else {
+        errEl.textContent = 'Username atau password salah. Gunakan admin / lembeyan2026.';
+        errEl.classList.remove('hidden');
+      }
+    }
+
+    function showAdminDashboard() {
+      document.getElementById('admin-login-view').classList.add('hidden');
+      document.getElementById('admin-dashboard-view').classList.remove('hidden');
+      document.getElementById('admin-ticker-input').value = document.getElementById('ticker-text-1').textContent.trim();
+      document.getElementById('admin-nikah-input').value = dataStatistik['2026'].totalNikah;
+      document.getElementById('admin-bimwin-input').value = dataStatistik['2026'].bimwin;
+    }
+
+    function saveAdminChanges() {
+      const newTicker = document.getElementById('admin-ticker-input').value.trim();
+      const newNikah = parseInt(document.getElementById('admin-nikah-input').value) || 248;
+      const newBimwin = parseInt(document.getElementById('admin-bimwin-input').value) || 496;
+
+      if (newTicker) {
+        document.getElementById('ticker-text-1').textContent = newTicker;
+        document.getElementById('ticker-text-2').textContent = newTicker;
+      }
+
+      dataStatistik['2026'].totalNikah = newNikah;
+      dataStatistik['2026'].bimwin = newBimwin;
+      dataStatistik['2026'].rataBulan = (newNikah / 12).toFixed(1).replace('.', ',');
+
+      document.getElementById('hero-total-nikah').textContent = newNikah;
+      document.getElementById('hero-peserta-bimwin').textContent = newBimwin;
+
+      if (currentYear === '2026') {
+        updateStatYear('2026');
+      }
+
+      document.getElementById('admin-save-msg').classList.remove('hidden');
+    }
+
+    // 7. MOBILE MENU TOGGLE & INISIALISASI HALAMAN
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('mobile-menu').classList.add('hidden');
+      });
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderPetugas();
+      initChart();
+      renderMateri();
+    });
+  </script>
+</body>
+</html>
